@@ -1,0 +1,364 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Política de Privacidad — Espacio Solé</title>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600&family=DM+Sans:wght@300;400;500&display=swap" rel="stylesheet"/>
+  <style>
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+    :root {
+      --bg: #f9f6f1;
+      --surface: #ffffff;
+      --accent: #2d6a4f;
+      --accent-light: #e8f4ee;
+      --text: #1a1a1a;
+      --muted: #6b7280;
+      --border: #e5e0d8;
+      --heading-font: 'Playfair Display', Georgia, serif;
+      --body-font: 'DM Sans', sans-serif;
+    }
+
+    html { scroll-behavior: smooth; }
+
+    body {
+      background: var(--bg);
+      color: var(--text);
+      font-family: var(--body-font);
+      font-weight: 300;
+      line-height: 1.75;
+      min-height: 100vh;
+    }
+
+    /* ── Header ── */
+    header {
+      background: var(--surface);
+      border-bottom: 1px solid var(--border);
+      padding: 0 2rem;
+      display: flex;
+      align-items: center;
+      gap: 1rem;
+      height: 64px;
+      position: sticky;
+      top: 0;
+      z-index: 10;
+    }
+
+    .logo-mark {
+      width: 36px;
+      height: 36px;
+      background: var(--accent);
+      border-radius: 50%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      flex-shrink: 0;
+    }
+
+    .logo-mark svg { width: 18px; height: 18px; fill: white; }
+
+    header .brand {
+      font-family: var(--heading-font);
+      font-size: 1.1rem;
+      color: var(--accent);
+      letter-spacing: 0.01em;
+    }
+
+    /* ── Hero ── */
+    .hero {
+      background: linear-gradient(135deg, #1b4332 0%, #2d6a4f 60%, #40916c 100%);
+      color: white;
+      padding: 5rem 2rem 4rem;
+      text-align: center;
+      position: relative;
+      overflow: hidden;
+    }
+
+    .hero::before {
+      content: '';
+      position: absolute;
+      inset: 0;
+      background-image: radial-gradient(circle at 20% 80%, rgba(255,255,255,0.05) 0%, transparent 50%),
+                        radial-gradient(circle at 80% 20%, rgba(255,255,255,0.07) 0%, transparent 50%);
+    }
+
+    .hero-tag {
+      display: inline-block;
+      background: rgba(255,255,255,0.15);
+      border: 1px solid rgba(255,255,255,0.25);
+      color: rgba(255,255,255,0.9);
+      font-size: 0.72rem;
+      font-weight: 500;
+      letter-spacing: 0.12em;
+      text-transform: uppercase;
+      padding: 0.35rem 1rem;
+      border-radius: 100px;
+      margin-bottom: 1.5rem;
+    }
+
+    .hero h1 {
+      font-family: var(--heading-font);
+      font-size: clamp(2rem, 5vw, 3rem);
+      font-weight: 600;
+      line-height: 1.2;
+      margin-bottom: 1rem;
+      position: relative;
+    }
+
+    .hero p {
+      color: rgba(255,255,255,0.75);
+      font-size: 0.95rem;
+      position: relative;
+    }
+
+    /* ── Main content ── */
+    main {
+      max-width: 780px;
+      margin: 0 auto;
+      padding: 3rem 2rem 5rem;
+    }
+
+    .last-update {
+      display: flex;
+      align-items: center;
+      gap: 0.5rem;
+      font-size: 0.82rem;
+      color: var(--muted);
+      margin-bottom: 2.5rem;
+      padding-bottom: 2rem;
+      border-bottom: 1px solid var(--border);
+    }
+
+    .last-update::before {
+      content: '';
+      width: 8px;
+      height: 8px;
+      border-radius: 50%;
+      background: var(--accent);
+      flex-shrink: 0;
+    }
+
+    /* ── Sections ── */
+    section {
+      margin-bottom: 2.5rem;
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 2rem 2rem 1.75rem;
+      position: relative;
+      animation: fadeUp 0.5s ease both;
+    }
+
+    section:nth-child(2) { animation-delay: 0.05s; }
+    section:nth-child(3) { animation-delay: 0.1s; }
+    section:nth-child(4) { animation-delay: 0.15s; }
+    section:nth-child(5) { animation-delay: 0.2s; }
+    section:nth-child(6) { animation-delay: 0.25s; }
+    section:nth-child(7) { animation-delay: 0.3s; }
+
+    @keyframes fadeUp {
+      from { opacity: 0; transform: translateY(16px); }
+      to   { opacity: 1; transform: translateY(0); }
+    }
+
+    .section-num {
+      position: absolute;
+      top: 1.75rem;
+      right: 1.75rem;
+      font-family: var(--heading-font);
+      font-size: 2.5rem;
+      color: var(--accent-light);
+      line-height: 1;
+      user-select: none;
+    }
+
+    section h2 {
+      font-family: var(--heading-font);
+      font-size: 1.15rem;
+      font-weight: 600;
+      color: var(--accent);
+      margin-bottom: 0.85rem;
+      display: flex;
+      align-items: center;
+      gap: 0.6rem;
+    }
+
+    section h2 .icon {
+      width: 28px;
+      height: 28px;
+      background: var(--accent-light);
+      border-radius: 6px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      flex-shrink: 0;
+      font-size: 0.9rem;
+    }
+
+    section p {
+      font-size: 0.93rem;
+      color: #374151;
+      line-height: 1.8;
+      margin-bottom: 0.75rem;
+    }
+
+    section p:last-child { margin-bottom: 0; }
+
+    ul {
+      list-style: none;
+      margin: 0.5rem 0 0.75rem;
+      padding: 0;
+    }
+
+    ul li {
+      font-size: 0.93rem;
+      color: #374151;
+      padding: 0.35rem 0 0.35rem 1.4rem;
+      position: relative;
+      border-bottom: 1px dashed var(--border);
+    }
+
+    ul li:last-child { border-bottom: none; }
+
+    ul li::before {
+      content: '→';
+      position: absolute;
+      left: 0;
+      color: var(--accent);
+      font-size: 0.8rem;
+    }
+
+    /* ── Contact card ── */
+    .contact-card {
+      background: linear-gradient(135deg, var(--accent-light) 0%, #d1fae5 100%);
+      border: 1px solid #a7f3d0;
+      border-radius: 12px;
+      padding: 1.75rem 2rem;
+      margin-top: 2rem;
+    }
+
+    .contact-card h3 {
+      font-family: var(--heading-font);
+      font-size: 1rem;
+      color: var(--accent);
+      margin-bottom: 0.75rem;
+    }
+
+    .contact-card a {
+      color: var(--accent);
+      font-weight: 500;
+      text-decoration: none;
+      border-bottom: 1px solid currentColor;
+    }
+
+    /* ── Footer ── */
+    footer {
+      text-align: center;
+      padding: 2rem;
+      font-size: 0.8rem;
+      color: var(--muted);
+      border-top: 1px solid var(--border);
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <div class="logo-mark">
+      <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+        <path d="M12 2C6.48 2 2 6.48 2 12c0 1.85.5 3.58 1.37 5.07L2 22l4.93-1.37A9.94 9.94 0 0 0 12 22c5.52 0 10-4.48 10-10S17.52 2 12 2zm0 18c-1.66 0-3.21-.45-4.55-1.23l-.32-.19-3.32.87.87-3.22-.21-.34A7.93 7.93 0 0 1 4 12c0-4.41 3.59-8 8-8s8 3.59 8 8-3.59 8-8 8z"/>
+      </svg>
+    </div>
+    <span class="brand">Espacio Solé</span>
+  </header>
+
+  <div class="hero">
+    <div class="hero-tag">Documento legal</div>
+    <h1>Política de Privacidad</h1>
+    <p>Asistente virtual de WhatsApp — Espacio Solé</p>
+  </div>
+
+  <main>
+    <div class="last-update">Última actualización: 2 de abril de 2026</div>
+
+    <section>
+      <span class="section-num">01</span>
+      <h2><span class="icon">ℹ️</span> Introducción</h2>
+      <p>Esta Política de Privacidad describe cómo <strong>Espacio Solé</strong> recopila, utiliza y protege la información de los usuarios que interactúan con nuestro asistente virtual a través de WhatsApp.</p>
+      <p>Al iniciar una conversación con nuestro bot, aceptás los términos descritos en este documento.</p>
+    </section>
+
+    <section>
+      <span class="section-num">02</span>
+      <h2><span class="icon">📋</span> Datos que recopilamos</h2>
+      <p>Durante la interacción con el asistente virtual podemos recopilar los siguientes datos:</p>
+      <ul>
+        <li>Número de teléfono de WhatsApp</li>
+        <li>Mensajes enviados al bot durante la conversación</li>
+        <li>Fecha y hora de los mensajes</li>
+        <li>Nombre de perfil de WhatsApp (si está disponible públicamente)</li>
+      </ul>
+      <p>No recopilamos datos sensibles como contraseñas, información bancaria ni documentos de identidad.</p>
+    </section>
+
+    <section>
+      <span class="section-num">03</span>
+      <h2><span class="icon">🎯</span> Finalidad del uso de los datos</h2>
+      <p>Los datos recopilados se utilizan exclusivamente para:</p>
+      <ul>
+        <li>Responder consultas sobre actividades, horarios y precios del gimnasio</li>
+        <li>Gestionar el historial de conversación para brindar respuestas contextualizadas</li>
+        <li>Derivar la consulta a un asesor humano cuando corresponda</li>
+        <li>Mejorar la calidad del servicio de atención al cliente</li>
+      </ul>
+    </section>
+
+    <section>
+      <span class="section-num">04</span>
+      <h2><span class="icon">🔒</span> Almacenamiento y seguridad</h2>
+      <p>Los mensajes e información de conversación se almacenan en servidores seguros con acceso restringido al equipo de Espacio Solé. Aplicamos medidas técnicas razonables para proteger esta información frente a accesos no autorizados.</p>
+      <p>Los datos de conversación se conservan por un período máximo de 90 días, luego del cual son eliminados automáticamente.</p>
+    </section>
+
+    <section>
+      <span class="section-num">05</span>
+      <h2><span class="icon">🚫</span> Compartición de datos con terceros</h2>
+      <p>Espacio Solé <strong>no vende, cede ni comparte</strong> tus datos personales con terceros con fines comerciales o publicitarios.</p>
+      <p>Los datos pueden ser procesados por proveedores de tecnología que utilizamos para operar el servicio (infraestructura de mensajería, almacenamiento en la nube), quienes están sujetos a sus propias políticas de privacidad y obligaciones de confidencialidad.</p>
+    </section>
+
+    <section>
+      <span class="section-num">06</span>
+      <h2><span class="icon">✅</span> Tus derechos</h2>
+      <p>Tenés derecho a:</p>
+      <ul>
+        <li>Solicitar el acceso a los datos que tenemos sobre vos</li>
+        <li>Pedir la eliminación de tus datos de nuestros sistemas</li>
+        <li>Solicitar la corrección de información incorrecta</li>
+        <li>Revocar tu consentimiento en cualquier momento dejando de interactuar con el bot</li>
+      </ul>
+      <p>Para ejercer cualquiera de estos derechos, podés contactarnos directamente.</p>
+    </section>
+
+    <section>
+      <span class="section-num">07</span>
+      <h2><span class="icon">📝</span> Cambios en esta política</h2>
+      <p>Espacio Solé se reserva el derecho de actualizar esta Política de Privacidad en cualquier momento. Los cambios serán publicados en esta misma página con la fecha de actualización correspondiente.</p>
+      <p>Te recomendamos revisarla periódicamente para estar informado/a.</p>
+    </section>
+
+    <div class="contact-card">
+      <h3>¿Preguntas sobre tu privacidad?</h3>
+      <p style="font-size:0.92rem; color:#374151; margin-bottom:0.4rem;">Si tenés alguna consulta relacionada con el tratamiento de tus datos personales, podés comunicarte con nosotros:</p>
+      <p style="font-size:0.92rem; color:#374151;"><strong>Espacio Solé</strong> — La Plata, Buenos Aires, Argentina<br>
+      Contacto: <a href="https://wa.me/5491100000000">WhatsApp</a> · Recepción del gimnasio</p>
+    </div>
+  </main>
+
+  <footer>
+    © 2026 Espacio Solé. Todos los derechos reservados.
+  </footer>
+
+</body>
+</html>
